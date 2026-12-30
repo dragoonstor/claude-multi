@@ -157,7 +157,7 @@ public static class Base {
 // Il contient l'empreinte du programme : rien n'est execute avant ces deux verifications.
 public class Info { public int Version; public string Sha256, Notes; public int Taille; public bool Comptes; }
 public static class Maj {
-  public const int Version = 5;
+  public const int Version = 6;
   const int Max = 20 * 1024 * 1024;
   static string Ressource(string n) { using (var s = Assembly.GetExecutingAssembly().GetManifestResourceStream(n)) { if (s == null) return ""; using (var r = new StreamReader(s)) return r.ReadToEnd().Trim(); } }
   static string Depot { get { return Ressource("depot.txt"); } }
